@@ -16,6 +16,9 @@ python -m http.server 8000
 ```
 Then open http://localhost:8000
 
+## Live site
+Published with GitHub Pages: https://elissantihanabayo.github.io/portfolio-elissa/
+
 ## Deploy
 This folder can be published directly to GitHub Pages or any static host:
 - Push this repository to GitHub.
