@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0%" stop-color="#dbeafe"/>
+      <stop offset="100%" stop-color="#bfdbfe"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e3a5f"/>
+      <stop offset="100%" stop-color="#152a45"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="750" fill="url(#bg)"/>
+  <circle cx="300" cy="520" r="320" fill="#c7d9f0" opacity="0.6"/>
+  <ellipse cx="300" cy="320" rx="118" ry="132" fill="#d4a574"/>
+  <ellipse cx="300" cy="285" rx="125" ry="115" fill="#2c1a0e"/>
+  <ellipse cx="300" cy="332" rx="108" ry="118" fill="#d4a574"/>
+  <ellipse cx="260" cy="315" rx="10" ry="7" fill="#2c1a0e"/>
+  <ellipse cx="340" cy="315" rx="10" ry="7" fill="#2c1a0e"/>
+  <circle cx="263" cy="313" r="3" fill="#fff"/>
+  <circle cx="343" cy="313" r="3" fill="#fff"/>
+  <path d="M248 290 Q260 282 275 286" stroke="#2c1a0e" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M325 286 Q340 282 352 290" stroke="#2c1a0e" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M295 330 Q300 355 305 355 Q300 360 295 355" fill="#c08a5a"/>
+  <path d="M272 385 Q300 405 328 385" stroke="#8a5a3a" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <path d="M130 750 L180 500 Q240 460 300 450 Q360 460 420 500 L470 750 Z" fill="url(#shirt)"/>
+  <path d="M270 450 L300 520 L330 450" fill="#f0f4f8"/>
+  <path d="M292 450 L300 480 L308 450" fill="#1f6feb"/>
+  <text x="300" y="700" font-family="Georgia,serif" font-size="22" fill="#9fb3d1" text-anchor="middle" letter-spacing="4">NTIHANABAYO ELISSA</text>
+  <text x="300" y="728" font-family="Arial,sans-serif" font-size="13" fill="#7f96b3" text-anchor="middle" letter-spacing="2">PROFESSIONAL PHOTO PLACEHOLDER</text>
+</svg>

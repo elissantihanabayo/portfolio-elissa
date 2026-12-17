@@ -1,0 +1,41 @@
+NTIHANABAYO ELISSA
+Computer Science Student | Aspiring Software Developer | Technology & Innovation Enthusiast
+Kigali, Rwanda
+Email: elissantihanabayo@gmail.com | LinkedIn: linkedin.com/in/ntihanabayo-elissa | GitHub: github.com/ntihanabayo-elissa
+
+PROFESSIONAL SUMMARY
+Motivated Computer Science student with a strong foundation in mathematics, physics, and computing. Passionate about building practical software solutions that solve real-world problems. Experienced in academic and personal projects spanning retail management systems, web development, and computer vision. Seeking opportunities to grow as a software developer and contribute to impactful technology initiatives.
+
+EDUCATION
+Bachelor's Degree in Information Systems (In Progress)
+[University of Rwanda], Kigali, Rwanda
+[2026] ? Present
+Relevant coursework: Mathematics, Physics, Computer Science, Linear Algebra, Discrete Mathematics, Programming, Database Management, Computer Networking
+
+College Saint Andre? ? Secondary Education
+Combination: Mathematics, Physics and Computer Science (MPC)
+National Examination Results: 87.02% (Mathematics: 90%, Physics: 81.1%, Computer Science: 81%)
+
+TECHNICAL SKILLS
+Programming Languages: C++, Python, SQL, JavaScript
+Web: HTML, CSS, JavaScript, Responsive Design, Frontend Development, Backend Development
+Databases: SQL, Database Design, Data Management, Database Queries
+CS Foundations: OOP, Data Structures & Algorithms, Problem-Solving, Computer Architecture, Computer Networking, Software Development
+Tools: Visual Studio Code, Git, GitHub, MySQL, Microsoft Office
+
+PROJECTS
+Retail Management & Financial Intelligence System ? A desktop/business system for inventory, sales, expenses, profit tracking, supplier management, analytics, and decision support. (C++/Python/SQL)
+Fruit Shop Website ? A responsive e-commerce website with product catalog, cart, ordering, user accounts, and payment interface. (HTML/CSS/JavaScript)
+High-Performance Face Recognition Attendance System ? Automated attendance using face detection and recognition with database integration. (Python/C++)
+
+LEADERSHIP & ACHIEVEMENTS
+Adventist association leader, Choir Vice President ? Adventist Association: supported coordination, rehearsals, and team collaboration.
+Listening Room Leadership ? Adventist Association: organized listening sessions and supported member engagement.
+Club Coordination ? coordinated activities, encouraged teamwork, and contributed to community initiatives.
+Academic Excellence ? National Examination (MPC): 87.02% overall.
+
+LANGUAGES
+English, Kinyarwanda
+
+REFERENCES
+Available upon request.

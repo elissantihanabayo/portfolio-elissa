@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#b45309"/>
+      <stop offset="100%" stop-color="#dc6a2a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g)"/>
+  <circle cx="980" cy="120" r="220" fill="#ffffff" opacity="0.06"/>
+  <circle cx="160" cy="560" r="260" fill="#ffffff" opacity="0.05"/>
+  <g transform="translate(120,180)" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.9">
+    
+    <circle cx="60" cy="75" r="50"/>
+    <path d="M60 25 Q80 5 95 15"/>
+    <path d="M60 25 Q55 5 45 10"/>
+    <circle cx="170" cy="60" r="35"/>
+    <path d="M170 25 L170 10 M160 15 L180 15"/>
+    <path d="M250 110 Q250 50 290 50 Q330 50 330 110 Z"/>
+    <line x1="290" y1="50" x2="290" y2="110"/>
+    <circle cx="380" cy="80" r="30"/>
+    <path d="M365 65 L395 95 M395 65 L365 95" stroke-width="2"/>
+
+  </g>
+  <text x="120" y="470" font-family="Georgia,serif" font-size="62" font-weight="700" fill="#ffffff">Fruit Shop Website</text>
+  <text x="120" y="530" font-family="Arial,sans-serif" font-size="28" fill="#dbeafe" letter-spacing="1">E-commerce storefront &amp; ordering platform</text>
+</svg>
